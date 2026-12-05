@@ -8,13 +8,16 @@ A make.fun entry for "The Pettiest Line a Program Ever Delivered": one line,
 at most 140 characters, naming the pettiest thing a piece of software has
 ever done to a person.
 
-## The line
+## The line (R2)
 
-> My phone's Do Not Disturb woke me at 3 a.m. just to tell me:
-> 'Do Not Disturb is on.'
+> My bank app charged me a $2 convenience fee just to check
+> whether I could afford the $2 convenience fee.
 
-The silencer makes the noise: the one feature whose whole job is to keep
-the night quiet chooses 3 a.m. to announce itself.
+The fee audits itself: the app charges two dollars to answer whether
+you can afford the two dollars it just charged. R2 replaces the R1 Do
+Not Disturb line after the judged-round sample showed the winners'
+method — a petty app betrayal with specific numbers and an escalating
+second beat.
 
 ## Run
 
